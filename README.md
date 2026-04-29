@@ -1,6 +1,6 @@
 # 👶 Moms Verdict — Mumzworld AI Intern (Track A)
 
-Moms Verdict takes raw customer reviews for any Mumzworld product and produces a structured bilingual verdict — summary, pros, cons, numeric ratings (where supported by reviews), age suitability, and information gaps — in natural English and native GCC Arabic. The system says "I don't know" when reviews are sparse, never invents facts, and fails explicitly rather than silently when inputs are bad.
+Moms Verdict takes raw customer reviews for any Mumzworld product and produces a structured bilingual verdict  summary, pros, cons, numeric ratings (where supported by reviews), age suitability, and information gaps in natural English and native GCC Arabic. The system says "I don't know" when reviews are sparse, never invents facts, and fails explicitly rather than silently when inputs are bad.
 
 ---
 
