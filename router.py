@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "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"
+API_KEY = ""
 
 response = requests.post(
     "https://openrouter.ai/api/v1/chat/completions",
