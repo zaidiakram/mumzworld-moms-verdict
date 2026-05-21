@@ -32,7 +32,7 @@ with st.sidebar:
         st.session_state["reviews"] = EXAMPLES[choice]["reviews"]
         st.rerun()
 
-# ── Inputs ────────────────────────────────────────────────────
+# ── Inputs 
 product = st.text_input(
     "Product Name",
     value=st.session_state["product"],
@@ -88,7 +88,7 @@ if st.button("Generate Moms Verdict", type="primary", use_container_width=True):
         "📄 Raw JSON"
     ])
 
-    # ── English tab ───────────────────────────────────────────
+    # ── English tab 
     with tab_en:
         en = result["english"]
 
@@ -137,7 +137,7 @@ if st.button("Generate Moms Verdict", type="primary", use_container_width=True):
             gaps = " ".join(gaps)
         st.info(gaps or "No gaps identified.")
 
-    # ── Arabic tab ────────────────────────────────────────────
+    # ── Arabic tab 
     with tab_ar:
         ar = result["arabic"]
 
@@ -176,6 +176,6 @@ if st.button("Generate Moms Verdict", type="primary", use_container_width=True):
             ar_gaps = " ".join(ar_gaps)
         st.info(ar_gaps or "لا توجد ثغرات.")
 
-    # ── JSON tab ──────────────────────────────────────────────
+
     with tab_json:
         st.json(result)
